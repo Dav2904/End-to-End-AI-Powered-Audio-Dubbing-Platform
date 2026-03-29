@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.wav
+*.mp4
+*.mp3
+*.log
+*.pt
+*.pth
+*.bin
+*.dll
+tts_models/
